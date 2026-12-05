@@ -112,7 +112,7 @@ describe("mute and solo", () => {
   });
 });
 
-describe("scoreToEvents (the viaframe adapter)", () => {
+describe("scoreToEvents (the mallory adapter)", () => {
   test("constant tempo: time and dur are tick * 60 / (bpm * 480)", () => {
     const ev = scoreToNoteEvents(score());
     assert.deepEqual(ev, [

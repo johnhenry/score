@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://viaframe.johnhenry.me/schemas/score.schema.json",
+  "$id": "https://mallory.johnhenry.me/schemas/score.schema.json",
   "title": "Score (format 1)",
   "description": "A piece of music as data: notes on a tick timeline (480 ticks to the quarter note), tracks, and the tempo, meter and key maps and repeat marks that say how it is read. Ticks are authoritative; seconds are derived through the tempo map (docs/design/score.md, \"Interchange\"). Modelled on music-studio's Score (src/core/model/types.ts). Unknown fields are ignored by readers and kept by writers that round-trip. Limits below are the schema's bounds; a reader may be stricter.",
   "type": "object",
@@ -46,7 +46,7 @@
     "patches": {
       "type": "array",
       "maxItems": 64,
-      "description": "Synth patches the tracks point at by instrumentId (\"patch:<id>\"), carried in the score so a shared score is self-contained. Their shape belongs to the audio side (viaframe's DSP patch or music-studio's SynthPatch) and is not constrained here.",
+      "description": "Synth patches the tracks point at by instrumentId (\"patch:<id>\"), carried in the score so a shared score is self-contained. Their shape belongs to the audio side (mallory's DSP patch or music-studio's SynthPatch) and is not constrained here.",
       "items": { "type": "object" }
     },
     "buses": {
