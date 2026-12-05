@@ -55,7 +55,7 @@ export interface ClefChange {
 
 /**
  * A track is an instrument (a part), not a clip lane. Clips and patterns
- * (viaframe #828) are a different shape and will live beside `tracks`, not
+ * (mallory #828) are a different shape and will live beside `tracks`, not
  * inside it.
  */
 export interface Track {
@@ -137,7 +137,7 @@ export interface RepeatMark {
  *
  * Unknown fields are ignored by readers and kept by writers that round-trip:
  * every function here returns the caller's extra fields intact when it copies a
- * score, and none rejects them. That is where patterns and clips (viaframe
+ * score, and none rejects them. That is where patterns and clips (mallory
  * #828) will go: new optional top-level fields, not a new `version`.
  */
 export interface Score {
