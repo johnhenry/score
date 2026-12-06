@@ -3,7 +3,7 @@ import { buildPerformance, performanceTempo, type Performance } from "./performa
 import { bpmAtTick, buildTempoMap, durationSeconds, secondsAtTick, secondsPerTick, type TempoMap } from "./tempo.js";
 import type { Score } from "./types.js";
 
-/** One sounding note, in seconds: the shape viaframe's audio side consumes. */
+/** One sounding note, in seconds: the shape mallory's audio side consumes. */
 export interface NoteEvent {
   /** MIDI note number. */
   note: number;
